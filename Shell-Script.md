@@ -12,3 +12,7 @@ cp -a /tmp/dist/* /var/www/
 
 umount /tmp/dist
 #######################################################################################
+
+
+# md5sum vs sha1sum 속도테스트 in Device
+ md5sum > sha1sum 3배정도 차이남.
