@@ -16,3 +16,6 @@ umount /tmp/dist
 
 # md5sum vs sha1sum 속도테스트 in Device
  md5sum > sha1sum 3배정도 차이남.
+
+# Get file using tftp
+tftp -g -r P2PTunnelServer 192.168.40.233
